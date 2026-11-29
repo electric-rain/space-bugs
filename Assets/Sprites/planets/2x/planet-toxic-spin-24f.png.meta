@@ -1,0 +1,754 @@
+fileFormatVersion: 2
+guid: 367be3f5c7690924680f7eda60f989b8
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -4669800452185640075
+    second: planet-toxic-spin-24f_0
+  - first:
+      213: 1043917534950601715
+    second: planet-toxic-spin-24f_1
+  - first:
+      213: 542078307648006917
+    second: planet-toxic-spin-24f_2
+  - first:
+      213: -2571424821260255824
+    second: planet-toxic-spin-24f_3
+  - first:
+      213: -7046702273488208378
+    second: planet-toxic-spin-24f_4
+  - first:
+      213: 3291759891434518604
+    second: planet-toxic-spin-24f_5
+  - first:
+      213: 5493792682568866710
+    second: planet-toxic-spin-24f_6
+  - first:
+      213: -1783613979421358922
+    second: planet-toxic-spin-24f_7
+  - first:
+      213: -6627373196175690080
+    second: planet-toxic-spin-24f_8
+  - first:
+      213: -6033455208623364635
+    second: planet-toxic-spin-24f_9
+  - first:
+      213: -2875727088648288875
+    second: planet-toxic-spin-24f_10
+  - first:
+      213: 4343199364311338001
+    second: planet-toxic-spin-24f_11
+  - first:
+      213: 5555914771938548532
+    second: planet-toxic-spin-24f_12
+  - first:
+      213: -9037434624342495834
+    second: planet-toxic-spin-24f_13
+  - first:
+      213: 2706443235429032779
+    second: planet-toxic-spin-24f_14
+  - first:
+      213: -6512332153359987620
+    second: planet-toxic-spin-24f_15
+  - first:
+      213: 5586592852924662765
+    second: planet-toxic-spin-24f_16
+  - first:
+      213: -2809063993530369843
+    second: planet-toxic-spin-24f_17
+  - first:
+      213: -77470148696618164
+    second: planet-toxic-spin-24f_18
+  - first:
+      213: 7542995728832550205
+    second: planet-toxic-spin-24f_19
+  - first:
+      213: -7739355964972951905
+    second: planet-toxic-spin-24f_20
+  - first:
+      213: 3054154475867212020
+    second: planet-toxic-spin-24f_21
+  - first:
+      213: -6851175769042406687
+    second: planet-toxic-spin-24f_22
+  - first:
+      213: 7629859075010491369
+    second: planet-toxic-spin-24f_23
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: planet-toxic-spin-24f_0
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 1
+        width: 94
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 573348bfa39813fb0800000000000000
+      internalID: -4669800452185640075
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: planet-toxic-spin-24f_1
+      rect:
+        serializedVersion: 2
+        x: 97
+        y: 1
+        width: 94
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f33885977dbc7e00800000000000000
+      internalID: 1043917534950601715
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: planet-toxic-spin-24f_2
+      rect:
+        serializedVersion: 2
+        x: 193
+        y: 1
+        width: 94
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50bedc74959d58700800000000000000
+      internalID: 542078307648006917
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: planet-toxic-spin-24f_3
+      rect:
+        serializedVersion: 2
+        x: 289
+        y: 1
+        width: 94
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0bdf822cfb6705cd0800000000000000
+      internalID: -2571424821260255824
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: planet-toxic-spin-24f_4
+      rect:
+        serializedVersion: 2
+        x: 385
+        y: 1
+        width: 94
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60e3cc60e95153e90800000000000000
+      internalID: -7046702273488208378
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: planet-toxic-spin-24f_5
+      rect:
+        serializedVersion: 2
+        x: 481
+        y: 1
+        width: 94
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4835d64e2eaead20800000000000000
+      internalID: 3291759891434518604
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: planet-toxic-spin-24f_6
+      rect:
+        serializedVersion: 2
+        x: 577
+        y: 1
+        width: 94
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69b5822665fdd3c40800000000000000
+      internalID: 5493792682568866710
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: planet-toxic-spin-24f_7
+      rect:
+        serializedVersion: 2
+        x: 673
+        y: 1
+        width: 94
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b44b2429845f37e0800000000000000
+      internalID: -1783613979421358922
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: planet-toxic-spin-24f_8
+      rect:
+        serializedVersion: 2
+        x: 769
+        y: 1
+        width: 94
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a6b0000137d604a0800000000000000
+      internalID: -6627373196175690080
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: planet-toxic-spin-24f_9
+      rect:
+        serializedVersion: 2
+        x: 865
+        y: 1
+        width: 94
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e526c1547cd44ca0800000000000000
+      internalID: -6033455208623364635
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: planet-toxic-spin-24f_10
+      rect:
+        serializedVersion: 2
+        x: 961
+        y: 1
+        width: 94
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 595862af27d5718d0800000000000000
+      internalID: -2875727088648288875
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: planet-toxic-spin-24f_11
+      rect:
+        serializedVersion: 2
+        x: 1057
+        y: 1
+        width: 94
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11cca728fc4264c30800000000000000
+      internalID: 4343199364311338001
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: planet-toxic-spin-24f_12
+      rect:
+        serializedVersion: 2
+        x: 1153
+        y: 1
+        width: 94
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43b1ebf6c039a1d40800000000000000
+      internalID: 5555914771938548532
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: planet-toxic-spin-24f_13
+      rect:
+        serializedVersion: 2
+        x: 1249
+        y: 1
+        width: 94
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6adef3f6715949280800000000000000
+      internalID: -9037434624342495834
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: planet-toxic-spin-24f_14
+      rect:
+        serializedVersion: 2
+        x: 1345
+        y: 1
+        width: 94
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b43a18488c73f8520800000000000000
+      internalID: 2706443235429032779
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: planet-toxic-spin-24f_15
+      rect:
+        serializedVersion: 2
+        x: 1441
+        y: 1
+        width: 94
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5c8f9b096c8f95a0800000000000000
+      internalID: -6512332153359987620
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: planet-toxic-spin-24f_16
+      rect:
+        serializedVersion: 2
+        x: 1537
+        y: 1
+        width: 94
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de38f47c990978d40800000000000000
+      internalID: 5586592852924662765
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: planet-toxic-spin-24f_17
+      rect:
+        serializedVersion: 2
+        x: 1633
+        y: 1
+        width: 94
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc838425e233409d0800000000000000
+      internalID: -2809063993530369843
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: planet-toxic-spin-24f_18
+      rect:
+        serializedVersion: 2
+        x: 1729
+        y: 1
+        width: 94
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4bcd3a6f45cceef0800000000000000
+      internalID: -77470148696618164
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: planet-toxic-spin-24f_19
+      rect:
+        serializedVersion: 2
+        x: 1825
+        y: 1
+        width: 94
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d355a5f96aa1ea860800000000000000
+      internalID: 7542995728832550205
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: planet-toxic-spin-24f_20
+      rect:
+        serializedVersion: 2
+        x: 1921
+        y: 1
+        width: 94
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f969c7531c8489490800000000000000
+      internalID: -7739355964972951905
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: planet-toxic-spin-24f_21
+      rect:
+        serializedVersion: 2
+        x: 2017
+        y: 1
+        width: 94
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f80c3f6059826a20800000000000000
+      internalID: 3054154475867212020
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: planet-toxic-spin-24f_22
+      rect:
+        serializedVersion: 2
+        x: 2113
+        y: 1
+        width: 94
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e2b678efebbbe0a0800000000000000
+      internalID: -6851175769042406687
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: planet-toxic-spin-24f_23
+      rect:
+        serializedVersion: 2
+        x: 2209
+        y: 1
+        width: 94
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e37a4c6764b2e960800000000000000
+      internalID: 7629859075010491369
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      planet-toxic-spin-24f_0: -4669800452185640075
+      planet-toxic-spin-24f_1: 1043917534950601715
+      planet-toxic-spin-24f_10: -2875727088648288875
+      planet-toxic-spin-24f_11: 4343199364311338001
+      planet-toxic-spin-24f_12: 5555914771938548532
+      planet-toxic-spin-24f_13: -9037434624342495834
+      planet-toxic-spin-24f_14: 2706443235429032779
+      planet-toxic-spin-24f_15: -6512332153359987620
+      planet-toxic-spin-24f_16: 5586592852924662765
+      planet-toxic-spin-24f_17: -2809063993530369843
+      planet-toxic-spin-24f_18: -77470148696618164
+      planet-toxic-spin-24f_19: 7542995728832550205
+      planet-toxic-spin-24f_2: 542078307648006917
+      planet-toxic-spin-24f_20: -7739355964972951905
+      planet-toxic-spin-24f_21: 3054154475867212020
+      planet-toxic-spin-24f_22: -6851175769042406687
+      planet-toxic-spin-24f_23: 7629859075010491369
+      planet-toxic-spin-24f_3: -2571424821260255824
+      planet-toxic-spin-24f_4: -7046702273488208378
+      planet-toxic-spin-24f_5: 3291759891434518604
+      planet-toxic-spin-24f_6: 5493792682568866710
+      planet-toxic-spin-24f_7: -1783613979421358922
+      planet-toxic-spin-24f_8: -6627373196175690080
+      planet-toxic-spin-24f_9: -6033455208623364635
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

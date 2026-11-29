@@ -1,0 +1,1768 @@
+fileFormatVersion: 2
+guid: f4460ae8ea082844db6f3594428af436
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 3293542142565647105
+    second: warp-8f_0
+  - first:
+      213: -2378820408819822854
+    second: warp-8f_1
+  - first:
+      213: -8138486820652637061
+    second: warp-8f_2
+  - first:
+      213: -7026923838765821291
+    second: warp-8f_3
+  - first:
+      213: -8012594197442637723
+    second: warp-8f_4
+  - first:
+      213: 6380629694115580664
+    second: warp-8f_5
+  - first:
+      213: -5566285180584261289
+    second: warp-8f_6
+  - first:
+      213: -4908302838700639208
+    second: warp-8f_7
+  - first:
+      213: 3646792363598230877
+    second: warp-8f_8
+  - first:
+      213: -7623774678366092848
+    second: warp-8f_9
+  - first:
+      213: 7426854925557817254
+    second: warp-8f_10
+  - first:
+      213: -4202361125523283791
+    second: warp-8f_11
+  - first:
+      213: 8639768836759824475
+    second: warp-8f_12
+  - first:
+      213: -7023014756278962184
+    second: warp-8f_13
+  - first:
+      213: 7321674651610816168
+    second: warp-8f_14
+  - first:
+      213: -8361391732714945691
+    second: warp-8f_15
+  - first:
+      213: -2706970751754208008
+    second: warp-8f_16
+  - first:
+      213: -7248313892580846138
+    second: warp-8f_17
+  - first:
+      213: -5231418912513085737
+    second: warp-8f_18
+  - first:
+      213: -9153771625751711175
+    second: warp-8f_19
+  - first:
+      213: 5265387978183450961
+    second: warp-8f_20
+  - first:
+      213: 8625291477095951319
+    second: warp-8f_21
+  - first:
+      213: 1526337662087273103
+    second: warp-8f_22
+  - first:
+      213: -5073432699927418449
+    second: warp-8f_23
+  - first:
+      213: -597918009019933286
+    second: warp-8f_24
+  - first:
+      213: 8580762973957722262
+    second: warp-8f_25
+  - first:
+      213: 1327221180484808148
+    second: warp-8f_26
+  - first:
+      213: 1313915293922360921
+    second: warp-8f_27
+  - first:
+      213: -3154245784549803989
+    second: warp-8f_28
+  - first:
+      213: 5208768233439512446
+    second: warp-8f_29
+  - first:
+      213: 8576098071231387941
+    second: warp-8f_30
+  - first:
+      213: -4968699432048966905
+    second: warp-8f_31
+  - first:
+      213: 750249831929835414
+    second: warp-8f_32
+  - first:
+      213: -3512593638139048072
+    second: warp-8f_33
+  - first:
+      213: 6753611526872347490
+    second: warp-8f_34
+  - first:
+      213: -7749239566757510840
+    second: warp-8f_35
+  - first:
+      213: -4091784882305908771
+    second: warp-8f_36
+  - first:
+      213: 2143386506452675155
+    second: warp-8f_37
+  - first:
+      213: -307276056518366409
+    second: warp-8f_38
+  - first:
+      213: 1388646805432222756
+    second: warp-8f_39
+  - first:
+      213: 7268857823994871264
+    second: warp-8f_40
+  - first:
+      213: 624802302795644566
+    second: warp-8f_41
+  - first:
+      213: 5141357406893923503
+    second: warp-8f_42
+  - first:
+      213: 253230567544773710
+    second: warp-8f_43
+  - first:
+      213: -2217477698906813816
+    second: warp-8f_44
+  - first:
+      213: -6448035716304777207
+    second: warp-8f_45
+  - first:
+      213: 6016935271732597799
+    second: warp-8f_46
+  - first:
+      213: 6056097033871088274
+    second: warp-8f_47
+  - first:
+      213: -7948364279200800965
+    second: warp-8f_48
+  - first:
+      213: 5131420600932781430
+    second: warp-8f_49
+  - first:
+      213: -1861424698198408073
+    second: warp-8f_50
+  - first:
+      213: 2992764900342318863
+    second: warp-8f_51
+  - first:
+      213: 5646313565570222986
+    second: warp-8f_52
+  - first:
+      213: 7146958578511186984
+    second: warp-8f_53
+  - first:
+      213: 8893856545023355602
+    second: warp-8f_54
+  - first:
+      213: -8191552440412633148
+    second: warp-8f_55
+  - first:
+      213: 1727065703081600146
+    second: warp-8f_56
+  - first:
+      213: -5325096648869206021
+    second: warp-8f_57
+  - first:
+      213: 7607212579382517347
+    second: warp-8f_58
+  - first:
+      213: 5082835117097884823
+    second: warp-8f_59
+  - first:
+      213: -6719554846060381387
+    second: warp-8f_60
+  - first:
+      213: 6174697135556994336
+    second: warp-8f_61
+  - first:
+      213: -3578221831830729300
+    second: warp-8f_62
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: warp-8f_0
+      rect:
+        serializedVersion: 2
+        x: 59
+        y: 3
+        width: 14
+        height: 186
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1038764f02305bd20800000000000000
+      internalID: 3293542142565647105
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: warp-8f_1
+      rect:
+        serializedVersion: 2
+        x: 87
+        y: 171
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: afe48d3117bbcfed0800000000000000
+      internalID: -2378820408819822854
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: warp-8f_2
+      rect:
+        serializedVersion: 2
+        x: 155
+        y: 167
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b742dcd2b594e0f80800000000000000
+      internalID: -8138486820652637061
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: warp-8f_3
+      rect:
+        serializedVersion: 2
+        x: 179
+        y: 3
+        width: 26
+        height: 186
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59293a6bff95b7e90800000000000000
+      internalID: -7026923838765821291
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: warp-8f_4
+      rect:
+        serializedVersion: 2
+        x: 303
+        y: 3
+        width: 34
+        height: 186
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 560531ca70c8dc090800000000000000
+      internalID: -8012594197442637723
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: warp-8f_5
+      rect:
+        serializedVersion: 2
+        x: 427
+        y: 3
+        width: 46
+        height: 186
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8fa811996ec8c8850800000000000000
+      internalID: 6380629694115580664
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: warp-8f_6
+      rect:
+        serializedVersion: 2
+        x: 491
+        y: 171
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75901c4ae1590c2b0800000000000000
+      internalID: -5566285180584261289
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: warp-8f_7
+      rect:
+        serializedVersion: 2
+        x: 531
+        y: 167
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81cf431d29432ebb0800000000000000
+      internalID: -4908302838700639208
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: warp-8f_8
+      rect:
+        serializedVersion: 2
+        x: 543
+        y: 3
+        width: 62
+        height: 186
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5531e945520c9230800000000000000
+      internalID: 3646792363598230877
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: warp-8f_9
+      rect:
+        serializedVersion: 2
+        x: 295
+        y: 163
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d10f509259e23690800000000000000
+      internalID: -7623774678366092848
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: warp-8f_10
+      rect:
+        serializedVersion: 2
+        x: 683
+        y: 23
+        width: 42
+        height: 146
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6afdb34a43d711760800000000000000
+      internalID: 7426854925557817254
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: warp-8f_11
+      rect:
+        serializedVersion: 2
+        x: 147
+        y: 155
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b0264742d63ea5c0800000000000000
+      internalID: -4202361125523283791
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: warp-8f_12
+      rect:
+        serializedVersion: 2
+        x: 803
+        y: 155
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b582f884bff96e770800000000000000
+      internalID: 8639768836759824475
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: warp-8f_13
+      rect:
+        serializedVersion: 2
+        x: 835
+        y: 151
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f77aa7e94d398e90800000000000000
+      internalID: -7023014756278962184
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: warp-8f_14
+      rect:
+        serializedVersion: 2
+        x: 339
+        y: 139
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ae9e32cd40db9560800000000000000
+      internalID: 7321674651610816168
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: warp-8f_15
+      rect:
+        serializedVersion: 2
+        x: 487
+        y: 143
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56343a7058e56fb80800000000000000
+      internalID: -8361391732714945691
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: warp-8f_16
+      rect:
+        serializedVersion: 2
+        x: 743
+        y: 139
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8fc71548178ee6ad0800000000000000
+      internalID: -2706970751754208008
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: warp-8f_17
+      rect:
+        serializedVersion: 2
+        x: 819
+        y: 43
+        width: 26
+        height: 106
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c5903cfae0d86b90800000000000000
+      internalID: -7248313892580846138
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: warp-8f_18
+      rect:
+        serializedVersion: 2
+        x: 95
+        y: 131
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7dea56067344667b0800000000000000
+      internalID: -5231418912513085737
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: warp-8f_19
+      rect:
+        serializedVersion: 2
+        x: 163
+        y: 135
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 932f404843547f080800000000000000
+      internalID: -9153771625751711175
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: warp-8f_20
+      rect:
+        serializedVersion: 2
+        x: 283
+        y: 135
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 151ac3c087a621940800000000000000
+      internalID: 5265387978183450961
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: warp-8f_21
+      rect:
+        serializedVersion: 2
+        x: 811
+        y: 131
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7db228056e033b770800000000000000
+      internalID: 8625291477095951319
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: warp-8f_22
+      rect:
+        serializedVersion: 2
+        x: 935
+        y: 135
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8a130c4404ae2510800000000000000
+      internalID: 1526337662087273103
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: warp-8f_23
+      rect:
+        serializedVersion: 2
+        x: 279
+        y: 127
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa9a9f0f6db8799b0800000000000000
+      internalID: -5073432699927418449
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: warp-8f_24
+      rect:
+        serializedVersion: 2
+        x: 351
+        y: 123
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9dde8b1db4c3b7f0800000000000000
+      internalID: -597918009019933286
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: warp-8f_25
+      rect:
+        serializedVersion: 2
+        x: 527
+        y: 127
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6901394467ef41770800000000000000
+      internalID: 8580762973957722262
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: warp-8f_26
+      rect:
+        serializedVersion: 2
+        x: 727
+        y: 127
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ddeb29b1ac3b6210800000000000000
+      internalID: 1327221180484808148
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: warp-8f_27
+      rect:
+        serializedVersion: 2
+        x: 951
+        y: 63
+        width: 18
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95ef1379ff6fb3210800000000000000
+      internalID: 1313915293922360921
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: warp-8f_28
+      rect:
+        serializedVersion: 2
+        x: 27
+        y: 119
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b28b2adbb2ed934d0800000000000000
+      internalID: -3154245784549803989
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: warp-8f_29
+      rect:
+        serializedVersion: 2
+        x: 419
+        y: 115
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e77408f6c13494840800000000000000
+      internalID: 5208768233439512446
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: warp-8f_30
+      rect:
+        serializedVersion: 2
+        x: 491
+        y: 115
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 529d8a6f1cb640770800000000000000
+      internalID: 8576098071231387941
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: warp-8f_31
+      rect:
+        serializedVersion: 2
+        x: 919
+        y: 115
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 703490d1132ab0bb0800000000000000
+      internalID: -4968699432048966905
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: warp-8f_32
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 99
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69f69f44f3c696a00800000000000000
+      internalID: 750249831929835414
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: warp-8f_33
+      rect:
+        serializedVersion: 2
+        x: 1007
+        y: 103
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87fcc6652b2c04fc0800000000000000
+      internalID: -3512593638139048072
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: warp-8f_34
+      rect:
+        serializedVersion: 2
+        x: 407
+        y: 95
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 263b53ac6e5a9bd50800000000000000
+      internalID: 6753611526872347490
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: warp-8f_35
+      rect:
+        serializedVersion: 2
+        x: 795
+        y: 87
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8414408dbab257490800000000000000
+      internalID: -7749239566757510840
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: warp-8f_36
+      rect:
+        serializedVersion: 2
+        x: 943
+        y: 83
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ddfb7d8245f0737c0800000000000000
+      internalID: -4091784882305908771
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: warp-8f_37
+      rect:
+        serializedVersion: 2
+        x: 1003
+        y: 83
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35a2a75eba6debd10800000000000000
+      internalID: 2143386506452675155
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: warp-8f_38
+      rect:
+        serializedVersion: 2
+        x: 207
+        y: 79
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73b6d3bfd065cbbf0800000000000000
+      internalID: -307276056518366409
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: warp-8f_39
+      rect:
+        serializedVersion: 2
+        x: 107
+        y: 71
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 424c44489e6754310800000000000000
+      internalID: 1388646805432222756
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: warp-8f_40
+      rect:
+        serializedVersion: 2
+        x: 223
+        y: 71
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ed780acdab20e460800000000000000
+      internalID: 7268857823994871264
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: warp-8f_41
+      rect:
+        serializedVersion: 2
+        x: 347
+        y: 67
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69efaf0526ebba800800000000000000
+      internalID: 624802302795644566
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: warp-8f_42
+      rect:
+        serializedVersion: 2
+        x: 491
+        y: 71
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fac5c3d4255c95740800000000000000
+      internalID: 5141357406893923503
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: warp-8f_43
+      rect:
+        serializedVersion: 2
+        x: 527
+        y: 59
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4cd6c80cd7a38300800000000000000
+      internalID: 253230567544773710
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: warp-8f_44
+      rect:
+        serializedVersion: 2
+        x: 535
+        y: 59
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88a0f4318cfe931e0800000000000000
+      internalID: -2217477698906813816
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: warp-8f_45
+      rect:
+        serializedVersion: 2
+        x: 983
+        y: 63
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9005f9edda9f386a0800000000000000
+      internalID: -6448035716304777207
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: warp-8f_46
+      rect:
+        serializedVersion: 2
+        x: 155
+        y: 47
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 724d32420c2708350800000000000000
+      internalID: 6016935271732597799
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: warp-8f_47
+      rect:
+        serializedVersion: 2
+        x: 411
+        y: 47
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29ade2d6a249b0450800000000000000
+      internalID: 6056097033871088274
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: warp-8f_48
+      rect:
+        serializedVersion: 2
+        x: 923
+        y: 51
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3f15d0ecccb1b190800000000000000
+      internalID: -7948364279200800965
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: warp-8f_49
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 35
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67d48bf59d7763740800000000000000
+      internalID: 5131420600932781430
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: warp-8f_50
+      rect:
+        serializedVersion: 2
+        x: 663
+        y: 39
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 774ceb76914ea26e0800000000000000
+      internalID: -1861424698198408073
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: warp-8f_51
+      rect:
+        serializedVersion: 2
+        x: 739
+        y: 39
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f07492d02df688920800000000000000
+      internalID: 2992764900342318863
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: warp-8f_52
+      rect:
+        serializedVersion: 2
+        x: 931
+        y: 35
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8b484eb54cbb5e40800000000000000
+      internalID: 5646313565570222986
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: warp-8f_53
+      rect:
+        serializedVersion: 2
+        x: 947
+        y: 35
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82c079006f81f2360800000000000000
+      internalID: 7146958578511186984
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: warp-8f_54
+      rect:
+        serializedVersion: 2
+        x: 35
+        y: 31
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2da6661f7635d6b70800000000000000
+      internalID: 8893856545023355602
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: warp-8f_55
+      rect:
+        serializedVersion: 2
+        x: 343
+        y: 27
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c78836c472c15e80800000000000000
+      internalID: -8191552440412633148
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: warp-8f_56
+      rect:
+        serializedVersion: 2
+        x: 475
+        y: 27
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29460f74b15c7f710800000000000000
+      internalID: 1727065703081600146
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: warp-8f_57
+      rect:
+        serializedVersion: 2
+        x: 535
+        y: 31
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf72789bfc47916b0800000000000000
+      internalID: -5325096648869206021
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: warp-8f_58
+      rect:
+        serializedVersion: 2
+        x: 975
+        y: 27
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36e5af4498f329960800000000000000
+      internalID: 7607212579382517347
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: warp-8f_59
+      rect:
+        serializedVersion: 2
+        x: 167
+        y: 19
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79c1086eb9bd98640800000000000000
+      internalID: 5082835117097884823
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: warp-8f_60
+      rect:
+        serializedVersion: 2
+        x: 871
+        y: 19
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53bf0df18785fb2a0800000000000000
+      internalID: -6719554846060381387
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: warp-8f_61
+      rect:
+        serializedVersion: 2
+        x: 295
+        y: 11
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0252f70745ee0b550800000000000000
+      internalID: 6174697135556994336
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: warp-8f_62
+      rect:
+        serializedVersion: 2
+        x: 847
+        y: 11
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cad8e22c33a975ec0800000000000000
+      internalID: -3578221831830729300
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      warp-8f_0: 3293542142565647105
+      warp-8f_1: -2378820408819822854
+      warp-8f_10: 7426854925557817254
+      warp-8f_11: -4202361125523283791
+      warp-8f_12: 8639768836759824475
+      warp-8f_13: -7023014756278962184
+      warp-8f_14: 7321674651610816168
+      warp-8f_15: -8361391732714945691
+      warp-8f_16: -2706970751754208008
+      warp-8f_17: -7248313892580846138
+      warp-8f_18: -5231418912513085737
+      warp-8f_19: -9153771625751711175
+      warp-8f_2: -8138486820652637061
+      warp-8f_20: 5265387978183450961
+      warp-8f_21: 8625291477095951319
+      warp-8f_22: 1526337662087273103
+      warp-8f_23: -5073432699927418449
+      warp-8f_24: -597918009019933286
+      warp-8f_25: 8580762973957722262
+      warp-8f_26: 1327221180484808148
+      warp-8f_27: 1313915293922360921
+      warp-8f_28: -3154245784549803989
+      warp-8f_29: 5208768233439512446
+      warp-8f_3: -7026923838765821291
+      warp-8f_30: 8576098071231387941
+      warp-8f_31: -4968699432048966905
+      warp-8f_32: 750249831929835414
+      warp-8f_33: -3512593638139048072
+      warp-8f_34: 6753611526872347490
+      warp-8f_35: -7749239566757510840
+      warp-8f_36: -4091784882305908771
+      warp-8f_37: 2143386506452675155
+      warp-8f_38: -307276056518366409
+      warp-8f_39: 1388646805432222756
+      warp-8f_4: -8012594197442637723
+      warp-8f_40: 7268857823994871264
+      warp-8f_41: 624802302795644566
+      warp-8f_42: 5141357406893923503
+      warp-8f_43: 253230567544773710
+      warp-8f_44: -2217477698906813816
+      warp-8f_45: -6448035716304777207
+      warp-8f_46: 6016935271732597799
+      warp-8f_47: 6056097033871088274
+      warp-8f_48: -7948364279200800965
+      warp-8f_49: 5131420600932781430
+      warp-8f_5: 6380629694115580664
+      warp-8f_50: -1861424698198408073
+      warp-8f_51: 2992764900342318863
+      warp-8f_52: 5646313565570222986
+      warp-8f_53: 7146958578511186984
+      warp-8f_54: 8893856545023355602
+      warp-8f_55: -8191552440412633148
+      warp-8f_56: 1727065703081600146
+      warp-8f_57: -5325096648869206021
+      warp-8f_58: 7607212579382517347
+      warp-8f_59: 5082835117097884823
+      warp-8f_6: -5566285180584261289
+      warp-8f_60: -6719554846060381387
+      warp-8f_61: 6174697135556994336
+      warp-8f_62: -3578221831830729300
+      warp-8f_7: -4908302838700639208
+      warp-8f_8: 3646792363598230877
+      warp-8f_9: -7623774678366092848
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

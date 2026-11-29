@@ -1,0 +1,754 @@
+fileFormatVersion: 2
+guid: 32f4170a337b86446836ea34b3f61ff2
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 2511914574238290602
+    second: planet-gas-spin-24f_0
+  - first:
+      213: -214536635627365120
+    second: planet-gas-spin-24f_1
+  - first:
+      213: -7651048742371996902
+    second: planet-gas-spin-24f_2
+  - first:
+      213: -8046476948618921796
+    second: planet-gas-spin-24f_3
+  - first:
+      213: -4624255433327624282
+    second: planet-gas-spin-24f_4
+  - first:
+      213: -4430129212504592699
+    second: planet-gas-spin-24f_5
+  - first:
+      213: 6911024904392771027
+    second: planet-gas-spin-24f_6
+  - first:
+      213: 2653697508287605067
+    second: planet-gas-spin-24f_7
+  - first:
+      213: 1460440184694372785
+    second: planet-gas-spin-24f_8
+  - first:
+      213: 5154326588322001426
+    second: planet-gas-spin-24f_9
+  - first:
+      213: -4868578825007485131
+    second: planet-gas-spin-24f_10
+  - first:
+      213: -2643238099579448338
+    second: planet-gas-spin-24f_11
+  - first:
+      213: -5965433220015270178
+    second: planet-gas-spin-24f_12
+  - first:
+      213: 7088400156691787863
+    second: planet-gas-spin-24f_13
+  - first:
+      213: 6932983189672539943
+    second: planet-gas-spin-24f_14
+  - first:
+      213: -7236461114373459007
+    second: planet-gas-spin-24f_15
+  - first:
+      213: 5075402203868611157
+    second: planet-gas-spin-24f_16
+  - first:
+      213: 3960126287477676107
+    second: planet-gas-spin-24f_17
+  - first:
+      213: -1212971983763094412
+    second: planet-gas-spin-24f_18
+  - first:
+      213: 2330804516695757641
+    second: planet-gas-spin-24f_19
+  - first:
+      213: 32466067792179599
+    second: planet-gas-spin-24f_20
+  - first:
+      213: -7193414834484735095
+    second: planet-gas-spin-24f_21
+  - first:
+      213: -7928445079267584540
+    second: planet-gas-spin-24f_22
+  - first:
+      213: 691855485821675651
+    second: planet-gas-spin-24f_23
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: planet-gas-spin-24f_0
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 3
+        width: 186
+        height: 186
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa2999f1ffc1cd220800000000000000
+      internalID: 2511914574238290602
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: planet-gas-spin-24f_1
+      rect:
+        serializedVersion: 2
+        x: 195
+        y: 3
+        width: 186
+        height: 186
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00d9f1a0110d50df0800000000000000
+      internalID: -214536635627365120
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: planet-gas-spin-24f_2
+      rect:
+        serializedVersion: 2
+        x: 387
+        y: 3
+        width: 186
+        height: 186
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1bc7bfa4b302d590800000000000000
+      internalID: -7651048742371996902
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: planet-gas-spin-24f_3
+      rect:
+        serializedVersion: 2
+        x: 579
+        y: 3
+        width: 186
+        height: 186
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb83338e8db255090800000000000000
+      internalID: -8046476948618921796
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: planet-gas-spin-24f_4
+      rect:
+        serializedVersion: 2
+        x: 771
+        y: 3
+        width: 186
+        height: 186
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6af36d90f2853dfb0800000000000000
+      internalID: -4624255433327624282
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: planet-gas-spin-24f_5
+      rect:
+        serializedVersion: 2
+        x: 963
+        y: 3
+        width: 186
+        height: 186
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ce259bf3f40582c0800000000000000
+      internalID: -4430129212504592699
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: planet-gas-spin-24f_6
+      rect:
+        serializedVersion: 2
+        x: 1155
+        y: 3
+        width: 186
+        height: 186
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d5853cc884e8ef50800000000000000
+      internalID: 6911024904392771027
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: planet-gas-spin-24f_7
+      rect:
+        serializedVersion: 2
+        x: 1347
+        y: 3
+        width: 186
+        height: 186
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4962dae2d3d3d420800000000000000
+      internalID: 2653697508287605067
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: planet-gas-spin-24f_8
+      rect:
+        serializedVersion: 2
+        x: 1539
+        y: 3
+        width: 186
+        height: 186
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b9f9683c96844410800000000000000
+      internalID: 1460440184694372785
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: planet-gas-spin-24f_9
+      rect:
+        serializedVersion: 2
+        x: 1731
+        y: 3
+        width: 186
+        height: 186
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 212b84929b8d78740800000000000000
+      internalID: 5154326588322001426
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: planet-gas-spin-24f_10
+      rect:
+        serializedVersion: 2
+        x: 1923
+        y: 3
+        width: 186
+        height: 186
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53fa07e7a555f6cb0800000000000000
+      internalID: -4868578825007485131
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: planet-gas-spin-24f_11
+      rect:
+        serializedVersion: 2
+        x: 2115
+        y: 3
+        width: 186
+        height: 186
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee3d9c1f3f4515bd0800000000000000
+      internalID: -2643238099579448338
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: planet-gas-spin-24f_12
+      rect:
+        serializedVersion: 2
+        x: 2307
+        y: 3
+        width: 186
+        height: 186
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed6dca5b716863da0800000000000000
+      internalID: -5965433220015270178
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: planet-gas-spin-24f_13
+      rect:
+        serializedVersion: 2
+        x: 2499
+        y: 3
+        width: 186
+        height: 186
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 750ff65f26e0f5260800000000000000
+      internalID: 7088400156691787863
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: planet-gas-spin-24f_14
+      rect:
+        serializedVersion: 2
+        x: 2691
+        y: 3
+        width: 186
+        height: 186
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 727bf2e7a77e63060800000000000000
+      internalID: 6932983189672539943
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: planet-gas-spin-24f_15
+      rect:
+        serializedVersion: 2
+        x: 2883
+        y: 3
+        width: 186
+        height: 186
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c3b7d6f4fce29b90800000000000000
+      internalID: -7236461114373459007
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: planet-gas-spin-24f_16
+      rect:
+        serializedVersion: 2
+        x: 3075
+        y: 3
+        width: 186
+        height: 186
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 552c2dde9637f6640800000000000000
+      internalID: 5075402203868611157
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: planet-gas-spin-24f_17
+      rect:
+        serializedVersion: 2
+        x: 3267
+        y: 3
+        width: 186
+        height: 186
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b481bc670e135f630800000000000000
+      internalID: 3960126287477676107
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: planet-gas-spin-24f_18
+      rect:
+        serializedVersion: 2
+        x: 3459
+        y: 3
+        width: 186
+        height: 186
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 474cc494868aa2fe0800000000000000
+      internalID: -1212971983763094412
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: planet-gas-spin-24f_19
+      rect:
+        serializedVersion: 2
+        x: 3651
+        y: 3
+        width: 186
+        height: 186
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 943d68adb5ea85020800000000000000
+      internalID: 2330804516695757641
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: planet-gas-spin-24f_20
+      rect:
+        serializedVersion: 2
+        x: 3843
+        y: 3
+        width: 186
+        height: 186
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f81b10677b7537000800000000000000
+      internalID: 32466067792179599
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: planet-gas-spin-24f_21
+      rect:
+        serializedVersion: 2
+        x: 4035
+        y: 3
+        width: 186
+        height: 186
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9831384025bdb2c90800000000000000
+      internalID: -7193414834484735095
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: planet-gas-spin-24f_22
+      rect:
+        serializedVersion: 2
+        x: 4227
+        y: 3
+        width: 186
+        height: 186
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e5df05053188f190800000000000000
+      internalID: -7928445079267584540
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: planet-gas-spin-24f_23
+      rect:
+        serializedVersion: 2
+        x: 4419
+        y: 3
+        width: 186
+        height: 186
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3886e4416e6f99900800000000000000
+      internalID: 691855485821675651
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      planet-gas-spin-24f_0: 2511914574238290602
+      planet-gas-spin-24f_1: -214536635627365120
+      planet-gas-spin-24f_10: -4868578825007485131
+      planet-gas-spin-24f_11: -2643238099579448338
+      planet-gas-spin-24f_12: -5965433220015270178
+      planet-gas-spin-24f_13: 7088400156691787863
+      planet-gas-spin-24f_14: 6932983189672539943
+      planet-gas-spin-24f_15: -7236461114373459007
+      planet-gas-spin-24f_16: 5075402203868611157
+      planet-gas-spin-24f_17: 3960126287477676107
+      planet-gas-spin-24f_18: -1212971983763094412
+      planet-gas-spin-24f_19: 2330804516695757641
+      planet-gas-spin-24f_2: -7651048742371996902
+      planet-gas-spin-24f_20: 32466067792179599
+      planet-gas-spin-24f_21: -7193414834484735095
+      planet-gas-spin-24f_22: -7928445079267584540
+      planet-gas-spin-24f_23: 691855485821675651
+      planet-gas-spin-24f_3: -8046476948618921796
+      planet-gas-spin-24f_4: -4624255433327624282
+      planet-gas-spin-24f_5: -4430129212504592699
+      planet-gas-spin-24f_6: 6911024904392771027
+      planet-gas-spin-24f_7: 2653697508287605067
+      planet-gas-spin-24f_8: 1460440184694372785
+      planet-gas-spin-24f_9: 5154326588322001426
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

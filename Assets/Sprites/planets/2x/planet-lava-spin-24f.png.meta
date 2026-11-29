@@ -1,0 +1,754 @@
+fileFormatVersion: 2
+guid: 57d9f3d7aaf67494d98ec1fbf3994001
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -6137926992443894927
+    second: planet-lava-spin-24f_0
+  - first:
+      213: -3497500240256464289
+    second: planet-lava-spin-24f_1
+  - first:
+      213: 1067029604582884881
+    second: planet-lava-spin-24f_2
+  - first:
+      213: -3354344576565842890
+    second: planet-lava-spin-24f_3
+  - first:
+      213: 714473210199410284
+    second: planet-lava-spin-24f_4
+  - first:
+      213: 2165256692998953615
+    second: planet-lava-spin-24f_5
+  - first:
+      213: -6086140760553099220
+    second: planet-lava-spin-24f_6
+  - first:
+      213: 2126860671880869447
+    second: planet-lava-spin-24f_7
+  - first:
+      213: -7648227575491614019
+    second: planet-lava-spin-24f_8
+  - first:
+      213: -330520427626456315
+    second: planet-lava-spin-24f_9
+  - first:
+      213: 1088550801199319551
+    second: planet-lava-spin-24f_10
+  - first:
+      213: 3111189843488682125
+    second: planet-lava-spin-24f_11
+  - first:
+      213: -1086397517297999661
+    second: planet-lava-spin-24f_12
+  - first:
+      213: -3944949607985848023
+    second: planet-lava-spin-24f_13
+  - first:
+      213: 1686991217531304621
+    second: planet-lava-spin-24f_14
+  - first:
+      213: 4477311143720211584
+    second: planet-lava-spin-24f_15
+  - first:
+      213: -1752076768761283851
+    second: planet-lava-spin-24f_16
+  - first:
+      213: -5148712576669978473
+    second: planet-lava-spin-24f_17
+  - first:
+      213: -2468012376113795873
+    second: planet-lava-spin-24f_18
+  - first:
+      213: -519156711751906973
+    second: planet-lava-spin-24f_19
+  - first:
+      213: 7965051531992780955
+    second: planet-lava-spin-24f_20
+  - first:
+      213: 1268048336930159618
+    second: planet-lava-spin-24f_21
+  - first:
+      213: 1764243822701023240
+    second: planet-lava-spin-24f_22
+  - first:
+      213: -9085118459315184948
+    second: planet-lava-spin-24f_23
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: planet-lava-spin-24f_0
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 1
+        width: 94
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1739916abe3b1daa0800000000000000
+      internalID: -6137926992443894927
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: planet-lava-spin-24f_1
+      rect:
+        serializedVersion: 2
+        x: 97
+        y: 1
+        width: 94
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5a8ba1ef02667fc0800000000000000
+      internalID: -3497500240256464289
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: planet-lava-spin-24f_2
+      rect:
+        serializedVersion: 2
+        x: 193
+        y: 1
+        width: 94
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1160df1a5c9dece00800000000000000
+      internalID: 1067029604582884881
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: planet-lava-spin-24f_3
+      rect:
+        serializedVersion: 2
+        x: 289
+        y: 1
+        width: 94
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63ce8833169f271d0800000000000000
+      internalID: -3354344576565842890
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: planet-lava-spin-24f_4
+      rect:
+        serializedVersion: 2
+        x: 385
+        y: 1
+        width: 94
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c66087769915ae900800000000000000
+      internalID: 714473210199410284
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: planet-lava-spin-24f_5
+      rect:
+        serializedVersion: 2
+        x: 481
+        y: 1
+        width: 94
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8a5db18d798c0e10800000000000000
+      internalID: 2165256692998953615
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: planet-lava-spin-24f_6
+      rect:
+        serializedVersion: 2
+        x: 577
+        y: 1
+        width: 94
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c20f43a593fa98ba0800000000000000
+      internalID: -6086140760553099220
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: planet-lava-spin-24f_7
+      rect:
+        serializedVersion: 2
+        x: 673
+        y: 1
+        width: 94
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74635323380248d10800000000000000
+      internalID: 2126860671880869447
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: planet-lava-spin-24f_8
+      rect:
+        serializedVersion: 2
+        x: 769
+        y: 1
+        width: 94
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dbaa979ca890cd590800000000000000
+      internalID: -7648227575491614019
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: planet-lava-spin-24f_9
+      rect:
+        serializedVersion: 2
+        x: 865
+        y: 1
+        width: 94
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50b90581c61c96bf0800000000000000
+      internalID: -330520427626456315
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: planet-lava-spin-24f_10
+      rect:
+        serializedVersion: 2
+        x: 961
+        y: 1
+        width: 94
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff9c371bf2f4b1f00800000000000000
+      internalID: 1088550801199319551
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: planet-lava-spin-24f_11
+      rect:
+        serializedVersion: 2
+        x: 1057
+        y: 1
+        width: 94
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8032f9cdaa2d2b20800000000000000
+      internalID: 3111189843488682125
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: planet-lava-spin-24f_12
+      rect:
+        serializedVersion: 2
+        x: 1153
+        y: 1
+        width: 94
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d02698c6375ce0f0800000000000000
+      internalID: -1086397517297999661
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: planet-lava-spin-24f_13
+      rect:
+        serializedVersion: 2
+        x: 1249
+        y: 1
+        width: 94
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 921ef279b39b049c0800000000000000
+      internalID: -3944949607985848023
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: planet-lava-spin-24f_14
+      rect:
+        serializedVersion: 2
+        x: 1345
+        y: 1
+        width: 94
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: daa38240395696710800000000000000
+      internalID: 1686991217531304621
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: planet-lava-spin-24f_15
+      rect:
+        serializedVersion: 2
+        x: 1441
+        y: 1
+        width: 94
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 084575e63ca922e30800000000000000
+      internalID: 4477311143720211584
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: planet-lava-spin-24f_16
+      rect:
+        serializedVersion: 2
+        x: 1537
+        y: 1
+        width: 94
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5faf4c2367f5fa7e0800000000000000
+      internalID: -1752076768761283851
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: planet-lava-spin-24f_17
+      rect:
+        serializedVersion: 2
+        x: 1633
+        y: 1
+        width: 94
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 790fff8c0391c88b0800000000000000
+      internalID: -5148712576669978473
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: planet-lava-spin-24f_18
+      rect:
+        serializedVersion: 2
+        x: 1729
+        y: 1
+        width: 94
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fdc287ce1dbdfbdd0800000000000000
+      internalID: -2468012376113795873
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: planet-lava-spin-24f_19
+      rect:
+        serializedVersion: 2
+        x: 1825
+        y: 1
+        width: 94
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3698445a8b59bc8f0800000000000000
+      internalID: -519156711751906973
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: planet-lava-spin-24f_20
+      rect:
+        serializedVersion: 2
+        x: 1921
+        y: 1
+        width: 94
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b905c1eea2c898e60800000000000000
+      internalID: 7965051531992780955
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: planet-lava-spin-24f_21
+      rect:
+        serializedVersion: 2
+        x: 2017
+        y: 1
+        width: 94
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20c3fb87e33099110800000000000000
+      internalID: 1268048336930159618
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: planet-lava-spin-24f_22
+      rect:
+        serializedVersion: 2
+        x: 2113
+        y: 1
+        width: 94
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 800954dc86adb7810800000000000000
+      internalID: 1764243822701023240
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: planet-lava-spin-24f_23
+      rect:
+        serializedVersion: 2
+        x: 2209
+        y: 1
+        width: 94
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cca9c2275ec2be180800000000000000
+      internalID: -9085118459315184948
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      planet-lava-spin-24f_0: -6137926992443894927
+      planet-lava-spin-24f_1: -3497500240256464289
+      planet-lava-spin-24f_10: 1088550801199319551
+      planet-lava-spin-24f_11: 3111189843488682125
+      planet-lava-spin-24f_12: -1086397517297999661
+      planet-lava-spin-24f_13: -3944949607985848023
+      planet-lava-spin-24f_14: 1686991217531304621
+      planet-lava-spin-24f_15: 4477311143720211584
+      planet-lava-spin-24f_16: -1752076768761283851
+      planet-lava-spin-24f_17: -5148712576669978473
+      planet-lava-spin-24f_18: -2468012376113795873
+      planet-lava-spin-24f_19: -519156711751906973
+      planet-lava-spin-24f_2: 1067029604582884881
+      planet-lava-spin-24f_20: 7965051531992780955
+      planet-lava-spin-24f_21: 1268048336930159618
+      planet-lava-spin-24f_22: 1764243822701023240
+      planet-lava-spin-24f_23: -9085118459315184948
+      planet-lava-spin-24f_3: -3354344576565842890
+      planet-lava-spin-24f_4: 714473210199410284
+      planet-lava-spin-24f_5: 2165256692998953615
+      planet-lava-spin-24f_6: -6086140760553099220
+      planet-lava-spin-24f_7: 2126860671880869447
+      planet-lava-spin-24f_8: -7648227575491614019
+      planet-lava-spin-24f_9: -330520427626456315
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

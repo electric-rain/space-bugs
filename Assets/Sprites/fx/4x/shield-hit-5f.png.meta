@@ -1,0 +1,702 @@
+fileFormatVersion: 2
+guid: 75620a030e221c84f9f2a2feaf4c075f
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 2767440099375768533
+    second: shield-hit-5f_0
+  - first:
+      213: -4502371133052498484
+    second: shield-hit-5f_1
+  - first:
+      213: 2568912912899509859
+    second: shield-hit-5f_2
+  - first:
+      213: 7953224411621868818
+    second: shield-hit-5f_3
+  - first:
+      213: 4709388946910935285
+    second: shield-hit-5f_4
+  - first:
+      213: -1282660758614431279
+    second: shield-hit-5f_5
+  - first:
+      213: 7575933042052656786
+    second: shield-hit-5f_6
+  - first:
+      213: 2032858986971964528
+    second: shield-hit-5f_7
+  - first:
+      213: -6730689577717165125
+    second: shield-hit-5f_8
+  - first:
+      213: -3201191470081030032
+    second: shield-hit-5f_9
+  - first:
+      213: -620431398180615121
+    second: shield-hit-5f_10
+  - first:
+      213: -4776396961878291193
+    second: shield-hit-5f_11
+  - first:
+      213: 8536928856682507555
+    second: shield-hit-5f_12
+  - first:
+      213: 5457070524688748
+    second: shield-hit-5f_13
+  - first:
+      213: -1502630488089346124
+    second: shield-hit-5f_14
+  - first:
+      213: 3659393804258231199
+    second: shield-hit-5f_15
+  - first:
+      213: -5317802611474267111
+    second: shield-hit-5f_16
+  - first:
+      213: -8499133068800114410
+    second: shield-hit-5f_17
+  - first:
+      213: -2150373459863339638
+    second: shield-hit-5f_18
+  - first:
+      213: 6900668257108185594
+    second: shield-hit-5f_19
+  - first:
+      213: -2522680621892932520
+    second: shield-hit-5f_20
+  - first:
+      213: 6239352679611208148
+    second: shield-hit-5f_21
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: shield-hit-5f_0
+      rect:
+        serializedVersion: 2
+        x: 435
+        y: 115
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d3e67c9b1ce76620800000000000000
+      internalID: 2767440099375768533
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shield-hit-5f_1
+      rect:
+        serializedVersion: 2
+        x: 511
+        y: 3
+        width: 126
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ccdce6f1f4d5481c0800000000000000
+      internalID: -4502371133052498484
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shield-hit-5f_2
+      rect:
+        serializedVersion: 2
+        x: 307
+        y: 103
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36e0a400fac96a320800000000000000
+      internalID: 2568912912899509859
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shield-hit-5f_3
+      rect:
+        serializedVersion: 2
+        x: 399
+        y: 15
+        width: 98
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 215cfa1e6778f5e60800000000000000
+      internalID: 7953224411621868818
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shield-hit-5f_4
+      rect:
+        serializedVersion: 2
+        x: 183
+        y: 95
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f8f6c9bb4c1b5140800000000000000
+      internalID: 4709388946910935285
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shield-hit-5f_5
+      rect:
+        serializedVersion: 2
+        x: 283
+        y: 27
+        width: 74
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d9247bf5d2133ee0800000000000000
+      internalID: -1282660758614431279
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shield-hit-5f_6
+      rect:
+        serializedVersion: 2
+        x: 59
+        y: 83
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29e61b576fe132960800000000000000
+      internalID: 7575933042052656786
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shield-hit-5f_7
+      rect:
+        serializedVersion: 2
+        x: 159
+        y: 35
+        width: 62
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 074ace46a7a263c10800000000000000
+      internalID: 2032858986971964528
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shield-hit-5f_8
+      rect:
+        serializedVersion: 2
+        x: 47
+        y: 47
+        width: 34
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb39eb26d79c792a0800000000000000
+      internalID: -6730689577717165125
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shield-hit-5f_9
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 75
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0784fcf81551393d0800000000000000
+      internalID: -3201191470081030032
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shield-hit-5f_10
+      rect:
+        serializedVersion: 2
+        x: 275
+        y: 71
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2c02f73ee8c367f0800000000000000
+      internalID: -620431398180615121
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shield-hit-5f_11
+      rect:
+        serializedVersion: 2
+        x: 391
+        y: 75
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70d4df40544d6bdb0800000000000000
+      internalID: -4776396961878291193
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shield-hit-5f_12
+      rect:
+        serializedVersion: 2
+        x: 39
+        y: 67
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32da7578093497670800000000000000
+      internalID: 8536928856682507555
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shield-hit-5f_13
+      rect:
+        serializedVersion: 2
+        x: 87
+        y: 51
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c69632e3d23631000800000000000000
+      internalID: 5457070524688748
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shield-hit-5f_14
+      rect:
+        serializedVersion: 2
+        x: 223
+        y: 47
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4bf33c84885952be0800000000000000
+      internalID: -1502630488089346124
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shield-hit-5f_15
+      rect:
+        serializedVersion: 2
+        x: 363
+        y: 47
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f93c314d647c8c230800000000000000
+      internalID: 3659393804258231199
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shield-hit-5f_16
+      rect:
+        serializedVersion: 2
+        x: 47
+        y: 43
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9148e6523be5336b0800000000000000
+      internalID: -5317802611474267111
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shield-hit-5f_17
+      rect:
+        serializedVersion: 2
+        x: 503
+        y: 43
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 611c46711830d0a80800000000000000
+      internalID: -8499133068800114410
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shield-hit-5f_18
+      rect:
+        serializedVersion: 2
+        x: 67
+        y: 35
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8dfa6e3bb65822e0800000000000000
+      internalID: -2150373459863339638
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shield-hit-5f_19
+      rect:
+        serializedVersion: 2
+        x: 199
+        y: 23
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af15fb1f73914cf50800000000000000
+      internalID: 6900668257108185594
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shield-hit-5f_20
+      rect:
+        serializedVersion: 2
+        x: 331
+        y: 15
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85c6f421753adfcd0800000000000000
+      internalID: -2522680621892932520
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shield-hit-5f_21
+      rect:
+        serializedVersion: 2
+        x: 459
+        y: 3
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d19b906432a69650800000000000000
+      internalID: 6239352679611208148
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      shield-hit-5f_0: 2767440099375768533
+      shield-hit-5f_1: -4502371133052498484
+      shield-hit-5f_10: -620431398180615121
+      shield-hit-5f_11: -4776396961878291193
+      shield-hit-5f_12: 8536928856682507555
+      shield-hit-5f_13: 5457070524688748
+      shield-hit-5f_14: -1502630488089346124
+      shield-hit-5f_15: 3659393804258231199
+      shield-hit-5f_16: -5317802611474267111
+      shield-hit-5f_17: -8499133068800114410
+      shield-hit-5f_18: -2150373459863339638
+      shield-hit-5f_19: 6900668257108185594
+      shield-hit-5f_2: 2568912912899509859
+      shield-hit-5f_20: -2522680621892932520
+      shield-hit-5f_21: 6239352679611208148
+      shield-hit-5f_3: 7953224411621868818
+      shield-hit-5f_4: 4709388946910935285
+      shield-hit-5f_5: -1282660758614431279
+      shield-hit-5f_6: 7575933042052656786
+      shield-hit-5f_7: 2032858986971964528
+      shield-hit-5f_8: -6730689577717165125
+      shield-hit-5f_9: -3201191470081030032
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

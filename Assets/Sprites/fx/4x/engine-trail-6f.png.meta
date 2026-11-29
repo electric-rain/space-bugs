@@ -1,0 +1,1794 @@
+fileFormatVersion: 2
+guid: f38ca08e5f4d4b44ca9d70ef2f587868
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -4729556564845788720
+    second: engine-trail-6f_0
+  - first:
+      213: 406720319144437521
+    second: engine-trail-6f_1
+  - first:
+      213: 1829794430153105510
+    second: engine-trail-6f_2
+  - first:
+      213: -2537156117005337256
+    second: engine-trail-6f_3
+  - first:
+      213: 736740245009886915
+    second: engine-trail-6f_4
+  - first:
+      213: 4614005635478065019
+    second: engine-trail-6f_5
+  - first:
+      213: -2059433374317702249
+    second: engine-trail-6f_6
+  - first:
+      213: 6490015716259211942
+    second: engine-trail-6f_7
+  - first:
+      213: -4543198529046398518
+    second: engine-trail-6f_8
+  - first:
+      213: -8589694258383984167
+    second: engine-trail-6f_9
+  - first:
+      213: -7977586795671332917
+    second: engine-trail-6f_10
+  - first:
+      213: -8942966567035929621
+    second: engine-trail-6f_11
+  - first:
+      213: 42655059598390387
+    second: engine-trail-6f_12
+  - first:
+      213: -2710316927583474323
+    second: engine-trail-6f_13
+  - first:
+      213: 1283814224606292203
+    second: engine-trail-6f_14
+  - first:
+      213: -5293006950002528036
+    second: engine-trail-6f_15
+  - first:
+      213: -480242654641683282
+    second: engine-trail-6f_16
+  - first:
+      213: 1418623958303313876
+    second: engine-trail-6f_17
+  - first:
+      213: 1386739697458671501
+    second: engine-trail-6f_18
+  - first:
+      213: -3273800769458478395
+    second: engine-trail-6f_19
+  - first:
+      213: 2327149193371069373
+    second: engine-trail-6f_20
+  - first:
+      213: -7680222130631744013
+    second: engine-trail-6f_21
+  - first:
+      213: 1656389600826760106
+    second: engine-trail-6f_22
+  - first:
+      213: -4095090188772877326
+    second: engine-trail-6f_23
+  - first:
+      213: 494461127623194074
+    second: engine-trail-6f_24
+  - first:
+      213: 5325815903125829536
+    second: engine-trail-6f_25
+  - first:
+      213: -8795306236075284123
+    second: engine-trail-6f_26
+  - first:
+      213: 6022104134076595726
+    second: engine-trail-6f_27
+  - first:
+      213: -4116792914641463760
+    second: engine-trail-6f_28
+  - first:
+      213: 5030136527067234152
+    second: engine-trail-6f_29
+  - first:
+      213: 2894311810907138364
+    second: engine-trail-6f_30
+  - first:
+      213: 8125967235674333085
+    second: engine-trail-6f_31
+  - first:
+      213: 5743702743154951711
+    second: engine-trail-6f_32
+  - first:
+      213: -6563184036147546036
+    second: engine-trail-6f_33
+  - first:
+      213: 1973029671354716843
+    second: engine-trail-6f_34
+  - first:
+      213: -3015850581079190652
+    second: engine-trail-6f_35
+  - first:
+      213: 2599016407682158853
+    second: engine-trail-6f_36
+  - first:
+      213: -4215472173671594243
+    second: engine-trail-6f_37
+  - first:
+      213: 1564046910314127945
+    second: engine-trail-6f_38
+  - first:
+      213: -3958423525848051107
+    second: engine-trail-6f_39
+  - first:
+      213: -1615502296695529322
+    second: engine-trail-6f_40
+  - first:
+      213: 4613813489226573356
+    second: engine-trail-6f_41
+  - first:
+      213: -6082929393735202520
+    second: engine-trail-6f_42
+  - first:
+      213: -8872871509647300708
+    second: engine-trail-6f_43
+  - first:
+      213: 7991584320939418668
+    second: engine-trail-6f_44
+  - first:
+      213: -6286603807513618176
+    second: engine-trail-6f_45
+  - first:
+      213: 8566752436363872460
+    second: engine-trail-6f_46
+  - first:
+      213: 6867457805005236779
+    second: engine-trail-6f_47
+  - first:
+      213: -5395065443276042323
+    second: engine-trail-6f_48
+  - first:
+      213: -5614724515486439295
+    second: engine-trail-6f_49
+  - first:
+      213: -5457681694448142992
+    second: engine-trail-6f_50
+  - first:
+      213: 4269278256500582529
+    second: engine-trail-6f_51
+  - first:
+      213: -8194578087071621269
+    second: engine-trail-6f_52
+  - first:
+      213: -7113764188217860281
+    second: engine-trail-6f_53
+  - first:
+      213: -2650973540506281487
+    second: engine-trail-6f_54
+  - first:
+      213: 8429118728355418977
+    second: engine-trail-6f_55
+  - first:
+      213: 8506852137491126438
+    second: engine-trail-6f_56
+  - first:
+      213: -4376088138649800648
+    second: engine-trail-6f_57
+  - first:
+      213: 3006191774511888971
+    second: engine-trail-6f_58
+  - first:
+      213: 1983833589646370623
+    second: engine-trail-6f_59
+  - first:
+      213: 3464948388962035714
+    second: engine-trail-6f_60
+  - first:
+      213: 6205176081050285445
+    second: engine-trail-6f_61
+  - first:
+      213: 6219341735823742659
+    second: engine-trail-6f_62
+  - first:
+      213: -3404121503281660980
+    second: engine-trail-6f_63
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: engine-trail-6f_0
+      rect:
+        serializedVersion: 2
+        x: 27
+        y: 107
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d1004fcc5d3d5eb0800000000000000
+      internalID: -4729556564845788720
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: engine-trail-6f_1
+      rect:
+        serializedVersion: 2
+        x: 95
+        y: 119
+        width: 10
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 117a981b9f5f4a500800000000000000
+      internalID: 406720319144437521
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: engine-trail-6f_2
+      rect:
+        serializedVersion: 2
+        x: 159
+        y: 119
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 660a34de65cb46910800000000000000
+      internalID: 1829794430153105510
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: engine-trail-6f_3
+      rect:
+        serializedVersion: 2
+        x: 287
+        y: 119
+        width: 10
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85dff2a34f53accd0800000000000000
+      internalID: -2537156117005337256
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: engine-trail-6f_4
+      rect:
+        serializedVersion: 2
+        x: 347
+        y: 119
+        width: 14
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ce6c83795d693a00800000000000000
+      internalID: 736740245009886915
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: engine-trail-6f_5
+      rect:
+        serializedVersion: 2
+        x: 27
+        y: 99
+        width: 18
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7f025eedad380040800000000000000
+      internalID: 4614005635478065019
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: engine-trail-6f_6
+      rect:
+        serializedVersion: 2
+        x: 91
+        y: 103
+        width: 14
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7939535e14c6b63e0800000000000000
+      internalID: -2059433374317702249
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: engine-trail-6f_7
+      rect:
+        serializedVersion: 2
+        x: 219
+        y: 99
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6aa255a88ea211a50800000000000000
+      internalID: 6490015716259211942
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: engine-trail-6f_8
+      rect:
+        serializedVersion: 2
+        x: 343
+        y: 103
+        width: 18
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac9bc1c320153f0c0800000000000000
+      internalID: -4543198529046398518
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: engine-trail-6f_9
+      rect:
+        serializedVersion: 2
+        x: 91
+        y: 91
+        width: 18
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d96fc705964bc880800000000000000
+      internalID: -8589694258383984167
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: engine-trail-6f_10
+      rect:
+        serializedVersion: 2
+        x: 159
+        y: 95
+        width: 10
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc7d92f831be94190800000000000000
+      internalID: -7977586795671332917
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: engine-trail-6f_11
+      rect:
+        serializedVersion: 2
+        x: 279
+        y: 79
+        width: 22
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bebf0a50a4334e380800000000000000
+      internalID: -8942966567035929621
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: engine-trail-6f_12
+      rect:
+        serializedVersion: 2
+        x: 351
+        y: 95
+        width: 10
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3743c3bfc8a879000800000000000000
+      internalID: 42655059598390387
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: engine-trail-6f_13
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 75
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6da8ae3d15036ad0800000000000000
+      internalID: -2710316927583474323
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: engine-trail-6f_14
+      rect:
+        serializedVersion: 2
+        x: 87
+        y: 79
+        width: 14
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be8604f3c3601d110800000000000000
+      internalID: 1283814224606292203
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: engine-trail-6f_15
+      rect:
+        serializedVersion: 2
+        x: 155
+        y: 83
+        width: 14
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd0fc67f8367b86b0800000000000000
+      internalID: -5293006950002528036
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: engine-trail-6f_16
+      rect:
+        serializedVersion: 2
+        x: 99
+        y: 75
+        width: 10
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea4871c99d5d559f0800000000000000
+      internalID: -480242654641683282
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: engine-trail-6f_17
+      rect:
+        serializedVersion: 2
+        x: 155
+        y: 71
+        width: 18
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4df078059f6ffa310800000000000000
+      internalID: 1418623958303313876
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: engine-trail-6f_18
+      rect:
+        serializedVersion: 2
+        x: 223
+        y: 75
+        width: 10
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8fe4f65860be3310800000000000000
+      internalID: 1386739697458671501
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: engine-trail-6f_19
+      rect:
+        serializedVersion: 2
+        x: 343
+        y: 71
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c2e607ab8f1192d0800000000000000
+      internalID: -3273800769458478395
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: engine-trail-6f_20
+      rect:
+        serializedVersion: 2
+        x: 83
+        y: 59
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dbb28329cd1bb4020800000000000000
+      internalID: 2327149193371069373
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: engine-trail-6f_21
+      rect:
+        serializedVersion: 2
+        x: 91
+        y: 59
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f5e99be9ae5a6590800000000000000
+      internalID: -7680222130631744013
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: engine-trail-6f_22
+      rect:
+        serializedVersion: 2
+        x: 151
+        y: 63
+        width: 10
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aab1ee6e09dacf610800000000000000
+      internalID: 1656389600826760106
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: engine-trail-6f_23
+      rect:
+        serializedVersion: 2
+        x: 215
+        y: 51
+        width: 10
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2fb51078b215b27c0800000000000000
+      internalID: -4095090188772877326
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: engine-trail-6f_24
+      rect:
+        serializedVersion: 2
+        x: 351
+        y: 59
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad5383b96cdacd600800000000000000
+      internalID: 494461127623194074
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: engine-trail-6f_25
+      rect:
+        serializedVersion: 2
+        x: 99
+        y: 51
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a7f0f4b85919e940800000000000000
+      internalID: 5325815903125829536
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: engine-trail-6f_26
+      rect:
+        serializedVersion: 2
+        x: 151
+        y: 55
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56964fbe39bc0f580800000000000000
+      internalID: -8795306236075284123
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: engine-trail-6f_27
+      rect:
+        serializedVersion: 2
+        x: 163
+        y: 55
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0efb00bdcfc29350800000000000000
+      internalID: 6022104134076595726
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: engine-trail-6f_28
+      rect:
+        serializedVersion: 2
+        x: 227
+        y: 47
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03653f4e7a63ed6c0800000000000000
+      internalID: -4116792914641463760
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: engine-trail-6f_29
+      rect:
+        serializedVersion: 2
+        x: 287
+        y: 55
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86f3f834582aec540800000000000000
+      internalID: 5030136527067234152
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: engine-trail-6f_30
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 47
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c39665ed149aa2820800000000000000
+      internalID: 2894311810907138364
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: engine-trail-6f_31
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 35
+        width: 10
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9fd4dac52c35c070800000000000000
+      internalID: 8125967235674333085
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: engine-trail-6f_32
+      rect:
+        serializedVersion: 2
+        x: 159
+        y: 39
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f160035a63bb5bf40800000000000000
+      internalID: 5743702743154951711
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: engine-trail-6f_33
+      rect:
+        serializedVersion: 2
+        x: 215
+        y: 43
+        width: 10
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4839e174e2eae4a0800000000000000
+      internalID: -6563184036147546036
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: engine-trail-6f_34
+      rect:
+        serializedVersion: 2
+        x: 279
+        y: 39
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba25764580c916b10800000000000000
+      internalID: 1973029671354716843
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: engine-trail-6f_35
+      rect:
+        serializedVersion: 2
+        x: 27
+        y: 35
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4839e1b00eb8526d0800000000000000
+      internalID: -3015850581079190652
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: engine-trail-6f_36
+      rect:
+        serializedVersion: 2
+        x: 147
+        y: 39
+        width: 10
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5019e4117af811420800000000000000
+      internalID: 2599016407682158853
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: engine-trail-6f_37
+      rect:
+        serializedVersion: 2
+        x: 211
+        y: 35
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df6c2cf7462af75c0800000000000000
+      internalID: -4215472173671594243
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: engine-trail-6f_38
+      rect:
+        serializedVersion: 2
+        x: 227
+        y: 35
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9422255d06c94b510800000000000000
+      internalID: 1564046910314127945
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: engine-trail-6f_39
+      rect:
+        serializedVersion: 2
+        x: 351
+        y: 35
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d52174f96cad019c0800000000000000
+      internalID: -3958423525848051107
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: engine-trail-6f_40
+      rect:
+        serializedVersion: 2
+        x: 83
+        y: 27
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 690a2af68359499e0800000000000000
+      internalID: -1615502296695529322
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: engine-trail-6f_41
+      rect:
+        serializedVersion: 2
+        x: 163
+        y: 31
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2661456cee870040800000000000000
+      internalID: 4613813489226573356
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: engine-trail-6f_42
+      rect:
+        serializedVersion: 2
+        x: 283
+        y: 27
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82981a4f1f7159ba0800000000000000
+      internalID: -6082929393735202520
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: engine-trail-6f_43
+      rect:
+        serializedVersion: 2
+        x: 295
+        y: 27
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c97e9c95f5a3dd480800000000000000
+      internalID: -8872871509647300708
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: engine-trail-6f_44
+      rect:
+        serializedVersion: 2
+        x: 95
+        y: 23
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c24ec22499fc7ee60800000000000000
+      internalID: 7991584320939418668
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: engine-trail-6f_45
+      rect:
+        serializedVersion: 2
+        x: 99
+        y: 15
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0095889152f71c8a0800000000000000
+      internalID: -6286603807513618176
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: engine-trail-6f_46
+      rect:
+        serializedVersion: 2
+        x: 211
+        y: 15
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc84e28c3f733e670800000000000000
+      internalID: 8566752436363872460
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: engine-trail-6f_47
+      rect:
+        serializedVersion: 2
+        x: 223
+        y: 23
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2a22510d7c1e4f50800000000000000
+      internalID: 6867457805005236779
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: engine-trail-6f_48
+      rect:
+        serializedVersion: 2
+        x: 275
+        y: 15
+        width: 14
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dafcb894090e025b0800000000000000
+      internalID: -5395065443276042323
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: engine-trail-6f_49
+      rect:
+        serializedVersion: 2
+        x: 343
+        y: 19
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 188e0ce1dcd7412b0800000000000000
+      internalID: -5614724515486439295
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: engine-trail-6f_50
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 11
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07534493a6b6244b0800000000000000
+      internalID: -5457681694448142992
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: engine-trail-6f_51
+      rect:
+        serializedVersion: 2
+        x: 91
+        y: 15
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 188240664f58f3b30800000000000000
+      internalID: 4269278256500582529
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: engine-trail-6f_52
+      rect:
+        serializedVersion: 2
+        x: 223
+        y: 11
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6f55e385a2074e80800000000000000
+      internalID: -8194578087071621269
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: engine-trail-6f_53
+      rect:
+        serializedVersion: 2
+        x: 291
+        y: 11
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74f11614925d64d90800000000000000
+      internalID: -7113764188217860281
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: engine-trail-6f_54
+      rect:
+        serializedVersion: 2
+        x: 347
+        y: 7
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f9d9214c99d53bd0800000000000000
+      internalID: -2650973540506281487
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: engine-trail-6f_55
+      rect:
+        serializedVersion: 2
+        x: 359
+        y: 7
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1639735f2de3af470800000000000000
+      internalID: 8429118728355418977
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: engine-trail-6f_56
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 0
+        width: 6
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a85ee3a2f86e0670800000000000000
+      internalID: 8506852137491126438
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: engine-trail-6f_57
+      rect:
+        serializedVersion: 2
+        x: 147
+        y: 3
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8307afdf5030543c0800000000000000
+      internalID: -4376088138649800648
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: engine-trail-6f_58
+      rect:
+        serializedVersion: 2
+        x: 159
+        y: 0
+        width: 6
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4a7b7ecd7328b920800000000000000
+      internalID: 3006191774511888971
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: engine-trail-6f_59
+      rect:
+        serializedVersion: 2
+        x: 167
+        y: 0
+        width: 6
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f372c54932ef78b10800000000000000
+      internalID: 1983833589646370623
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: engine-trail-6f_60
+      rect:
+        serializedVersion: 2
+        x: 279
+        y: 0
+        width: 6
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 208e421a338f51030800000000000000
+      internalID: 3464948388962035714
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: engine-trail-6f_61
+      rect:
+        serializedVersion: 2
+        x: 287
+        y: 0
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 585b0cfe4c63d1650800000000000000
+      internalID: 6205176081050285445
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: engine-trail-6f_62
+      rect:
+        serializedVersion: 2
+        x: 339
+        y: 0
+        width: 6
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c619847b5a8f4650800000000000000
+      internalID: 6219341735823742659
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: engine-trail-6f_63
+      rect:
+        serializedVersion: 2
+        x: 347
+        y: 0
+        width: 6
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ccbb0a0578122c0d0800000000000000
+      internalID: -3404121503281660980
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      engine-trail-6f_0: -4729556564845788720
+      engine-trail-6f_1: 406720319144437521
+      engine-trail-6f_10: -7977586795671332917
+      engine-trail-6f_11: -8942966567035929621
+      engine-trail-6f_12: 42655059598390387
+      engine-trail-6f_13: -2710316927583474323
+      engine-trail-6f_14: 1283814224606292203
+      engine-trail-6f_15: -5293006950002528036
+      engine-trail-6f_16: -480242654641683282
+      engine-trail-6f_17: 1418623958303313876
+      engine-trail-6f_18: 1386739697458671501
+      engine-trail-6f_19: -3273800769458478395
+      engine-trail-6f_2: 1829794430153105510
+      engine-trail-6f_20: 2327149193371069373
+      engine-trail-6f_21: -7680222130631744013
+      engine-trail-6f_22: 1656389600826760106
+      engine-trail-6f_23: -4095090188772877326
+      engine-trail-6f_24: 494461127623194074
+      engine-trail-6f_25: 5325815903125829536
+      engine-trail-6f_26: -8795306236075284123
+      engine-trail-6f_27: 6022104134076595726
+      engine-trail-6f_28: -4116792914641463760
+      engine-trail-6f_29: 5030136527067234152
+      engine-trail-6f_3: -2537156117005337256
+      engine-trail-6f_30: 2894311810907138364
+      engine-trail-6f_31: 8125967235674333085
+      engine-trail-6f_32: 5743702743154951711
+      engine-trail-6f_33: -6563184036147546036
+      engine-trail-6f_34: 1973029671354716843
+      engine-trail-6f_35: -3015850581079190652
+      engine-trail-6f_36: 2599016407682158853
+      engine-trail-6f_37: -4215472173671594243
+      engine-trail-6f_38: 1564046910314127945
+      engine-trail-6f_39: -3958423525848051107
+      engine-trail-6f_4: 736740245009886915
+      engine-trail-6f_40: -1615502296695529322
+      engine-trail-6f_41: 4613813489226573356
+      engine-trail-6f_42: -6082929393735202520
+      engine-trail-6f_43: -8872871509647300708
+      engine-trail-6f_44: 7991584320939418668
+      engine-trail-6f_45: -6286603807513618176
+      engine-trail-6f_46: 8566752436363872460
+      engine-trail-6f_47: 6867457805005236779
+      engine-trail-6f_48: -5395065443276042323
+      engine-trail-6f_49: -5614724515486439295
+      engine-trail-6f_5: 4614005635478065019
+      engine-trail-6f_50: -5457681694448142992
+      engine-trail-6f_51: 4269278256500582529
+      engine-trail-6f_52: -8194578087071621269
+      engine-trail-6f_53: -7113764188217860281
+      engine-trail-6f_54: -2650973540506281487
+      engine-trail-6f_55: 8429118728355418977
+      engine-trail-6f_56: 8506852137491126438
+      engine-trail-6f_57: -4376088138649800648
+      engine-trail-6f_58: 3006191774511888971
+      engine-trail-6f_59: 1983833589646370623
+      engine-trail-6f_6: -2059433374317702249
+      engine-trail-6f_60: 3464948388962035714
+      engine-trail-6f_61: 6205176081050285445
+      engine-trail-6f_62: 6219341735823742659
+      engine-trail-6f_63: -3404121503281660980
+      engine-trail-6f_7: 6490015716259211942
+      engine-trail-6f_8: -4543198529046398518
+      engine-trail-6f_9: -8589694258383984167
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
