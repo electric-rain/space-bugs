@@ -11,7 +11,8 @@ public class ShipController : MonoBehaviour
 
     private float _acceleration;
     private float _maxSpeed;
-    
+    private float _stopDistance = 1f;
+
     private void Awake()
     {
         _rb = GetComponent<Rigidbody2D>();
@@ -20,6 +21,8 @@ public class ShipController : MonoBehaviour
 
     private void Start()
     {
+        Cursor.visible = false; //пока тут, потомпридумаю место получше.....
+
         if (_testShipData != null)
             Setup(_testShipData);
     }
@@ -48,13 +51,21 @@ public class ShipController : MonoBehaviour
         Vector3 mouseWorldPos = _cam.ScreenToWorldPoint(mouseScreenPos);
         mouseWorldPos.z = 0f;
 
-        Vector2 direction = ((Vector2)mouseWorldPos - _rb.position).normalized;
-        _rb.AddForce(direction * _acceleration);
+        Vector2 toMouse = (Vector2)mouseWorldPos - _rb.position;
+        float distance = toMouse.magnitude;
 
-        if (_rb.linearVelocity.magnitude > _maxSpeed)
-            _rb.linearVelocity = _rb.linearVelocity.normalized * _maxSpeed;
+        Vector2 targetVelocity = Vector2.zero;
 
-        ClampPosition();
+        if (distance > 0.01f)
+        {
+            float distanceRatio = Mathf.Clamp01(distance / _stopDistance);
+
+            targetVelocity = toMouse.normalized * (_maxSpeed * distanceRatio);
+        }
+
+        _rb.linearVelocity = Vector2.Lerp(_rb.linearVelocity, targetVelocity, _acceleration * Time.fixedDeltaTime);
+
+        //ClampPosition();
     }
 
     private void ClampPosition()
@@ -62,7 +73,7 @@ public class ShipController : MonoBehaviour
         float height = _cam.orthographicSize;
         float width = height * _cam.aspect;
 
-        float padding = 0.5f;
+        float padding = 2f;
 
         float minX = -width + padding;
         float maxX = width - padding;

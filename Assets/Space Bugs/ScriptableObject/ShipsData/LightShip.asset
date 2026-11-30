@@ -14,6 +14,6 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::ShipData
   ShipName: Space Cutter
   ShipPrefab: {fileID: 1047478321427500607, guid: 2dc03dc124fe2c1408526ed191d53a3e, type: 3}
-  Acceletation: 900
-  MaxSpeed: 100
-  Drag: 12
+  Acceletation: 100
+  MaxSpeed: 75
+  Drag: 1
