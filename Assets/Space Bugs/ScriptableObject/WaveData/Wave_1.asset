@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3b725079a3905a54baf88844947f7009, type: 3}
+  m_Name: Wave_1
+  m_EditorClassIdentifier: Assembly-CSharp::SpaceBugs.WaveData
+  WaveName: Wave1
+  Slots:
+  - {fileID: 11400000, guid: 935303a89cab6274e9bd75cdca041de2, type: 2}
+  - {fileID: 11400000, guid: f1aa391f82318d74aa5ead16121dd28d, type: 2}
+  - {fileID: 11400000, guid: 5f8beaee43e4d254a9257b800ab884f3, type: 2}
