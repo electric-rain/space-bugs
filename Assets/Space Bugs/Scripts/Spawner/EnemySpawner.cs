@@ -25,10 +25,16 @@ namespace SpaceBugs
                 enemy.transform.position = spawnPosition;
 
                 float offsetX = (i - (slot.Count - 1) / 2f) * slot.Spacing;
+                float escapeDirection = slot.SlotPosition.x < 0 ? -1f : 1f;
 
-                enemy.Setup(slot.EnemyType, offsetX, slot.SlotPosition.y);
+                enemy.Setup(slot.EnemyType, offsetX, slot.SlotPosition.y, escapeDirection, slot.EnemyType.EnemyPrefab);
 
-                enemy.OnEnemyDied += HandleEnemyDied;
+                if (enemy.TryGetComponent<EnemyHealth>(out var health))
+                {
+                    health.Setup(slot.EnemyType.MaxHealth, slot.EnemyType.EnemyPrefab);
+
+                    health.OnDied += HandleEnemyDied;
+                }
             }
         }
 
@@ -46,9 +52,16 @@ namespace SpaceBugs
             return pool;
         }
 
-        private void HandleEnemyDied(EnemyController enemy)
+        private void HandleEnemyDied(EnemyHealth health, GameObject prefab)
         {
-            enemy.OnEnemyDied -= HandleEnemyDied;
+            health.OnDied -= HandleEnemyDied;
+
+            EnemyController enemy = health.GetComponent<EnemyController>();
+
+            if (enemy != null && _pools.TryGetValue(prefab, out var pool))
+            {
+                pool.Return(enemy);
+            }
         }
     }
 }

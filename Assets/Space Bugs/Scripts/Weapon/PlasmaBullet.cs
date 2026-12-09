@@ -34,6 +34,12 @@ namespace SpaceBugs
 
         private void OnTriggerEnter2D(Collider2D collision)
         {
+            if(collision.TryGetComponent<EnemyHealth>(out var health))
+            {
+                health.TakeDamage(_damage);
+                Destroy(gameObject);
+            }
+            
             Destroy(gameObject);
         }
     }
