@@ -30,7 +30,6 @@ namespace SpaceBugs
 
         public event Action<EnemyController, GameObject> OnEscaped;
 
-
         private float _loopRadius = 2f;
         private float _loopSpeed = 4f;
 

@@ -242,10 +242,11 @@ GameObject:
   - component: {fileID: 8324849304361207457}
   - component: {fileID: 3051464205878291229}
   - component: {fileID: 5943725078948995095}
+  - component: {fileID: -8174374544855714156}
   - component: {fileID: 6922370573889526012}
   m_Layer: 7
   m_Name: Fighter
-  m_TagString: Enemy
+  m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -339,6 +340,18 @@ BoxCollider2D:
   m_AutoTiling: 0
   m_Size: {x: 2.08, y: 1.88}
   m_EdgeRadius: 0
+--- !u!114 &-8174374544855714156
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8774188763367183101}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 725e285af9c96bc468e62807733a44a8, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SpaceBugs.EnemyHealth
 --- !u!114 &6922370573889526012
 MonoBehaviour:
   m_ObjectHideFlags: 0
