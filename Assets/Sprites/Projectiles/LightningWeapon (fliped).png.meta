@@ -1,0 +1,474 @@
+fileFormatVersion: 2
+guid: 96558ac994a71634c9c5e595c3d3bd42
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -2018377609505646493
+    second: LightningWeapon (fliped)_0
+  - first:
+      213: -6602734039261366355
+    second: LightningWeapon (fliped)_1
+  - first:
+      213: -4369260912172171169
+    second: LightningWeapon (fliped)_2
+  - first:
+      213: 7598932561963987727
+    second: LightningWeapon (fliped)_3
+  - first:
+      213: -8547839957787593678
+    second: LightningWeapon (fliped)_4
+  - first:
+      213: -5588323704522049912
+    second: LightningWeapon (fliped)_5
+  - first:
+      213: 6475305785397772057
+    second: LightningWeapon (fliped)_6
+  - first:
+      213: 8530120975754322725
+    second: LightningWeapon (fliped)_7
+  - first:
+      213: 4061094235589235529
+    second: LightningWeapon (fliped)_8
+  - first:
+      213: 8142753681291475788
+    second: LightningWeapon (fliped)_9
+  - first:
+      213: -2743370141881485090
+    second: LightningWeapon (fliped)_10
+  - first:
+      213: -8013014455056536888
+    second: LightningWeapon (fliped)_11
+  - first:
+      213: -5004021258076936139
+    second: LightningWeapon (fliped)_12
+  - first:
+      213: -7978284800896448714
+    second: LightningWeapon (fliped)_13
+  - first:
+      213: 2328402143071565561
+    second: LightningWeapon (fliped)_14
+  - first:
+      213: -9147526573861968810
+    second: LightningWeapon (fliped)_15
+  - first:
+      213: -6239343074871235930
+    second: LightningWeapon (fliped)_16
+  - first:
+      213: 4831194859432034839
+    second: LightningWeapon (fliped)_17
+  - first:
+      213: 3856280202796151264
+    second: LightningWeapon (fliped)_18
+  - first:
+      213: -336826626236148575
+    second: LightningWeapon (fliped)_19
+  - first:
+      213: -3085668570159454186
+    second: LightningWeapon (fliped)_20
+  - first:
+      213: -7943243818817803339
+    second: LightningWeapon (fliped)_21
+  - first:
+      213: -2009749276157755855
+    second: LightningWeapon (fliped)_22
+  - first:
+      213: -6539500596348609007
+    second: LightningWeapon (fliped)_23
+  - first:
+      213: 1923961631283081964
+    second: LightningWeapon (fliped)_24
+  - first:
+      213: 7472963064519604412
+    second: LightningWeapon (fliped)_25
+  - first:
+      213: 5410923848065435764
+    second: LightningWeapon (fliped)_26
+  - first:
+      213: -7859706065033998625
+    second: LightningWeapon (fliped)_27
+  - first:
+      213: -2868623763638544323
+    second: LightningWeapon (fliped)_28
+  - first:
+      213: -7271278191436126677
+    second: LightningWeapon (fliped)_29
+  - first:
+      213: 465302362107436236
+    second: LightningWeapon (fliped)_30
+  - first:
+      213: 30973935085022328
+    second: LightningWeapon (fliped)_31
+  - first:
+      213: 6431813601899482976
+    second: LightningWeapon (fliped)_32
+  - first:
+      213: 7534788481091754843
+    second: LightningWeapon (fliped)_33
+  - first:
+      213: -6249580082633953782
+    second: LightningWeapon (fliped)_34
+  - first:
+      213: -7284085013685991509
+    second: LightningWeapon (fliped)_35
+  - first:
+      213: -7079400801861624039
+    second: LightningWeapon (fliped)_36
+  - first:
+      213: -6397534416755153917
+    second: LightningWeapon (fliped)_37
+  - first:
+      213: 7983255104473972877
+    second: LightningWeapon (fliped)_38
+  - first:
+      213: 5729632406330133797
+    second: LightningWeapon (fliped)_39
+  - first:
+      213: -6995182350721636263
+    second: LightningWeapon (fliped)_40
+  - first:
+      213: -9179346519301199814
+    second: LightningWeapon (fliped)_41
+  - first:
+      213: -331430350411216012
+    second: LightningWeapon (fliped)_42
+  - first:
+      213: 7890546908084073262
+    second: LightningWeapon (fliped)_43
+  - first:
+      213: 3555862885469685041
+    second: LightningWeapon (fliped)_44
+  - first:
+      213: -3438354634766099626
+    second: LightningWeapon (fliped)_45
+  - first:
+      213: 5033999931891681158
+    second: LightningWeapon (fliped)_46
+  - first:
+      213: 422823698834384212
+    second: LightningWeapon (fliped)_47
+  - first:
+      213: -5520324883893679781
+    second: LightningWeapon (fliped)_48
+  - first:
+      213: -3076116330751656011
+    second: LightningWeapon (fliped)_49
+  - first:
+      213: 1031887306093608429
+    second: LightningWeapon (fliped)_50
+  - first:
+      213: -6193086796177220818
+    second: LightningWeapon (fliped)_51
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 60
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: LightningWeapon (fliped)_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 480
+        width: 96
+        height: 96
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36850da02484df3e0800000000000000
+      internalID: -2018377609505646493
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LightningWeapon (fliped)_1
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 480
+        width: 96
+        height: 96
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da73273cf506e54a0800000000000000
+      internalID: -6602734039261366355
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LightningWeapon (fliped)_6
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 384
+        width: 96
+        height: 96
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91f7aaedd48ecd950800000000000000
+      internalID: 6475305785397772057
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LightningWeapon (fliped)_11
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 288
+        width: 96
+        height: 96
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8cae842decd0cc090800000000000000
+      internalID: -8013014455056536888
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LightningWeapon (fliped)_16
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 192
+        width: 96
+        height: 96
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6aaa186e7866969a0800000000000000
+      internalID: -6239343074871235930
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LightningWeapon (fliped)_21
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 96
+        width: 96
+        height: 96
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5bb2c07f4dde3c190800000000000000
+      internalID: -7943243818817803339
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LightningWeapon (fliped)_27
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 0
+        width: 96
+        height: 96
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fde4aa2f9f6bce290800000000000000
+      internalID: -7859706065033998625
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 7f255139cef7ad149a73fb7838d22c3b
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":6.0,"y":6.0},"gridSpriteSize":{"x":96.0,"y":96.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      LightningWeapon (fliped)_0: -2018377609505646493
+      LightningWeapon (fliped)_1: -6602734039261366355
+      LightningWeapon (fliped)_10: -2743370141881485090
+      LightningWeapon (fliped)_11: -8013014455056536888
+      LightningWeapon (fliped)_12: -5004021258076936139
+      LightningWeapon (fliped)_13: -7978284800896448714
+      LightningWeapon (fliped)_14: 2328402143071565561
+      LightningWeapon (fliped)_15: -9147526573861968810
+      LightningWeapon (fliped)_16: -6239343074871235930
+      LightningWeapon (fliped)_17: 4831194859432034839
+      LightningWeapon (fliped)_18: 3856280202796151264
+      LightningWeapon (fliped)_19: -336826626236148575
+      LightningWeapon (fliped)_2: -4369260912172171169
+      LightningWeapon (fliped)_20: -3085668570159454186
+      LightningWeapon (fliped)_21: -7943243818817803339
+      LightningWeapon (fliped)_22: -2009749276157755855
+      LightningWeapon (fliped)_23: -6539500596348609007
+      LightningWeapon (fliped)_24: 1923961631283081964
+      LightningWeapon (fliped)_25: 7472963064519604412
+      LightningWeapon (fliped)_26: 5410923848065435764
+      LightningWeapon (fliped)_27: -7859706065033998625
+      LightningWeapon (fliped)_28: -2868623763638544323
+      LightningWeapon (fliped)_29: -7271278191436126677
+      LightningWeapon (fliped)_3: 7598932561963987727
+      LightningWeapon (fliped)_30: 465302362107436236
+      LightningWeapon (fliped)_31: 30973935085022328
+      LightningWeapon (fliped)_4: -8547839957787593678
+      LightningWeapon (fliped)_5: -5588323704522049912
+      LightningWeapon (fliped)_6: 6475305785397772057
+      LightningWeapon (fliped)_7: 8530120975754322725
+      LightningWeapon (fliped)_8: 4061094235589235529
+      LightningWeapon (fliped)_9: 8142753681291475788
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

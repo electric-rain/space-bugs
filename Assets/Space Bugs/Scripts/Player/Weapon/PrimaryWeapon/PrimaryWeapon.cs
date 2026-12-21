@@ -31,7 +31,7 @@ namespace SpaceBugs
         private void Fire()
         {
             GameObject bulletObj = Instantiate(_currentData.BulletPrefab, _firePoint.position,
-            Quaternion.identity);
+            Quaternion.identity); //тут должен быть пул!!!!!!!!!
             
             if(bulletObj.TryGetComponent<PrimaryBullet>(out var bullet))
             {
