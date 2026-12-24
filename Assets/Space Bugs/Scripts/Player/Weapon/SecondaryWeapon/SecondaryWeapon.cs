@@ -34,9 +34,11 @@ namespace SpaceBugs
 
             if (data == null) return;
 
-            if (data.ProjectilePrefab != null)
+            GameObject prefabToSpawn = data.WeaponPrefab != null ? data.WeaponPrefab : data.ProjectilePrefab;
+
+            if (prefabToSpawn != null)
             {
-                GameObject weaponObj = Instantiate(data.ProjectilePrefab, _weaponPoint);
+                GameObject weaponObj = Instantiate(prefabToSpawn, _weaponPoint);
 
                 if (weaponObj.TryGetComponent<ISecondaryWeapon>(out var weapon))
                 {
@@ -57,4 +59,3 @@ namespace SpaceBugs
         }
     }
 }
-

@@ -352,6 +352,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 725e285af9c96bc468e62807733a44a8, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SpaceBugs.EnemyHealth
+  _fx: {fileID: 11400000, guid: 9d84c473bccdf9b45b1d24b6bf95cc95, type: 2}
 --- !u!114 &6922370573889526012
 MonoBehaviour:
   m_ObjectHideFlags: 0

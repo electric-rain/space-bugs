@@ -1,0 +1,18 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f083897d1d499584ab967e5c6ed6ae44, type: 3}
+  m_Name: N_M_Explosion
+  m_EditorClassIdentifier: Assembly-CSharp::SpaceBugs.FXData
+  EffectName: N_M_Explosion
+  EffectPrefab: {fileID: 2989769299257242808, guid: 784b8c2ebc293df4c904fd9e65e6003f, type: 3}
+  Duration: 0.6
+  Sound: {fileID: 0}

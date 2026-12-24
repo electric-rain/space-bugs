@@ -7,15 +7,15 @@ namespace SpaceBugs
     {
         [SerializeField] private int _prewarmCount = 10;
 
-        private Dictionary<GameObject, EnemyPool<EnemyController>> _pools
-            = new Dictionary<GameObject, EnemyPool<EnemyController>>();
+        private Dictionary<GameObject, ObjectPool<EnemyController>> _pools
+            = new Dictionary<GameObject, ObjectPool<EnemyController>>();
 
         private void OnEnable() => GameEvents.OnSpawnSlotRequested += HandleSpawnSlot;
         private void OnDisable() => GameEvents.OnSpawnSlotRequested -= HandleSpawnSlot;
 
         private void HandleSpawnSlot(SpawnSlotData slot)
         {
-            EnemyPool<EnemyController> pool = GetOrCreatePool(slot.EnemyType);
+            ObjectPool<EnemyController> pool = GetOrCreatePool(slot.EnemyType);
 
             for (int i = 0; i < slot.Count; i++)
             {
@@ -38,14 +38,14 @@ namespace SpaceBugs
             }
         }
 
-        private EnemyPool<EnemyController> GetOrCreatePool(EnemyData enemyData)
+        private ObjectPool<EnemyController> GetOrCreatePool(EnemyData enemyData)
         {
             GameObject prefab = enemyData.EnemyPrefab;
 
             if (!_pools.TryGetValue(prefab, out var pool))
             {
                 EnemyController prefabScript = prefab.GetComponent<EnemyController>();
-                pool = new EnemyPool<EnemyController>(prefabScript, transform, _prewarmCount);
+                pool = new ObjectPool<EnemyController>(prefabScript, transform, _prewarmCount);
                 _pools[prefab] = pool;
             }
 

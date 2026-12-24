@@ -10,10 +10,13 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 99e1b7b2c5b7f274cbffe8858b451ae0, type: 3}
-  m_Name: MissilsDara
+  m_Name: N_M_WeaponData
   m_EditorClassIdentifier: Assembly-CSharp::SpaceBugs.SecondaryWeaponData
-  ProjectilePrefab: {fileID: 0}
+  ProjectilePrefab: {fileID: 5816907685639404354, guid: fccb7511c35810b4087c5fbc67c57932, type: 3}
+  WeaponPrefab: {fileID: 3436205461040382580, guid: cc27eded0fc706a498aaf8f517a8763e, type: 3}
   Cooldown: 1
-  FireRate: 1
-  Damage: 50
-  MaxAmmo: 15
+  FireRate: 0.5
+  Damage: 40
+  MaxAmmo: 5
+  ProjectileSpeed: 5
+  ExplosionRadius: 4

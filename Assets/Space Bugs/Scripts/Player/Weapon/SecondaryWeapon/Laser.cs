@@ -3,7 +3,7 @@ using UnityEngine;
 
 namespace SpaceBugs
 {
-    public class PlayerLaser : MonoBehaviour, ISecondaryWeapon
+    public class Laser : MonoBehaviour, ISecondaryWeapon
     {
         [SerializeField] private LayerMask _enemyLayer;
 

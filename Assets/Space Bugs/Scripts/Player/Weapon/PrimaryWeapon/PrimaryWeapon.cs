@@ -1,4 +1,6 @@
 using UnityEngine;
+using System.Collections.Generic;
+
 
 namespace SpaceBugs
 {
@@ -7,7 +9,9 @@ namespace SpaceBugs
         [SerializeField] private PrimaryWeaponData _currentData;
         [SerializeField] private Transform _firePoint;
 
+        private int _prewarmCount = 20;
         private float _fireTimer;
+        private Dictionary<GameObject, ObjectPool<PrimaryBullet>> _pools = new();
 
         public void SetWeaponData(PrimaryWeaponData newData)
         {
@@ -30,15 +34,26 @@ namespace SpaceBugs
 
         private void Fire()
         {
-            GameObject bulletObj = Instantiate(_currentData.BulletPrefab, _firePoint.position,
-            Quaternion.identity); //тут должен быть пул!!!!!!!!!
-            
-            if(bulletObj.TryGetComponent<PrimaryBullet>(out var bullet))
+            var pool = GetOrCreatePool(_currentData.BulletPrefab);
+
+            PrimaryBullet bullet = pool.Get();
+            bullet.transform.position = _firePoint.position;
+            bullet.transform.rotation = Quaternion.identity;
+
+            bullet.Setup(_currentData.Damage, _currentData.BulletSpeed, _currentData.LifeTime);
+            bullet.OnExpired += (b) => pool.Return(b);
+            bullet.Fire();
+        }
+
+        private ObjectPool<PrimaryBullet> GetOrCreatePool(GameObject bulletPrefab)
+        {
+            if (!_pools.TryGetValue(bulletPrefab, out var pool))
             {
-                bullet.Setup(_currentData.Damage, _currentData.BulletSpeed, _currentData.LifeTime);
-                //можно удалить LifeTime (нормализовать для все видов пуль)
-                bullet.Fire();
+                var bulletScript = bulletPrefab.GetComponent<PrimaryBullet>();
+                pool = new ObjectPool<PrimaryBullet>(bulletScript, null, _prewarmCount);
+                _pools[bulletPrefab] = pool;
             }
+            return pool;
         }
     }
 }

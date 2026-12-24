@@ -6,6 +6,8 @@ namespace SpaceBugs
     public class EnemyHealth : MonoBehaviour
     {
         public event Action<EnemyHealth, GameObject> OnDied;
+        
+        [SerializeField] private FXData _fx;
 
         private GameObject _myPrefab;
         private int _currentHealth;
@@ -22,6 +24,7 @@ namespace SpaceBugs
 
             if (_currentHealth <= 0)
             {
+                GameEvents.Explosion(_fx, transform.position);
                 OnDied?.Invoke(this, _myPrefab);
             }
         }

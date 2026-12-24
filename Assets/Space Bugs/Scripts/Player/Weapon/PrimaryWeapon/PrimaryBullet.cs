@@ -1,9 +1,13 @@
+using System;
+using System.Xml.Serialization;
 using UnityEngine;
 
 namespace SpaceBugs
 {
     public class PrimaryBullet : MonoBehaviour
     {
+        public event Action<PrimaryBullet> OnExpired;
+
         private int _damage;
         private float _speed;
         private float _lifeTimer;
@@ -12,6 +16,11 @@ namespace SpaceBugs
         private void Awake()
         {
             _rb = GetComponent<Rigidbody2D>();
+        }
+
+        private void OnDisable()
+        {
+            OnExpired = null;
         }
 
         public void Setup(int damage, float speed, float lifeTimer)
@@ -29,16 +38,21 @@ namespace SpaceBugs
         private void Update()
         {
             _lifeTimer -= Time.deltaTime;
-            if (_lifeTimer <= 0) Destroy(gameObject);
+            if (_lifeTimer <= 0) Expire();
         }
 
         private void OnTriggerEnter2D(Collider2D collision)
         {
-            if(collision.TryGetComponent<EnemyHealth>(out var health))
+            if (collision.TryGetComponent<EnemyHealth>(out var health))
             {
                 health.TakeDamage(_damage);
-                Destroy(gameObject);
+                Expire();
             }
+        }
+
+        private void Expire()
+        {
+            OnExpired?.Invoke(this);
         }
     }
 }

@@ -534,6 +534,38 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &380346461
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 380346462}
+  m_Layer: 0
+  m_Name: Manager
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &380346462
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 380346461}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 2.1989, y: 1.81821, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 1378709039}
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &468582187
 GameObject:
   m_ObjectHideFlags: 0
@@ -866,6 +898,50 @@ Transform:
   - {fileID: 1919882145}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &1378709038
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1378709039}
+  - component: {fileID: 1378709040}
+  m_Layer: 0
+  m_Name: FXManager
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1378709039
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1378709038}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 380346462}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1378709040
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1378709038}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5933970cfa4231f4f9b28cf6fd9f6445, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SpaceBugs.FXManager
 --- !u!1 &1490588682
 GameObject:
   m_ObjectHideFlags: 0
@@ -956,7 +1032,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 80e7351ef0310ab47ad9fa8390731b8d, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SpaceBugs.PrimaryWeapon
-  _currentData: {fileID: 11400000, guid: 457cf3c6b0b8f4745bcd122b6764f14a, type: 2}
+  _currentData: {fileID: 11400000, guid: 4519310556da31d49bc237a565aa263d, type: 2}
   _firePoint: {fileID: 140261478}
 --- !u!114 &1490588688
 MonoBehaviour:
@@ -971,7 +1047,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SpaceBugs.SecondaryWeapon
   _weaponPoint: {fileID: 284426907}
-  _currentData: {fileID: 11400000, guid: 82dcfe82217ffc04e961b221b7b6166c, type: 2}
+  _currentData: {fileID: 11400000, guid: dc8beb4a7e437a94586cb7daf4d6cfd2, type: 2}
 --- !u!1 &1544976978
 GameObject:
   m_ObjectHideFlags: 0
@@ -6126,3 +6202,4 @@ SceneRoots:
   - {fileID: 1100413554}
   - {fileID: 906424925}
   - {fileID: 477319848}
+  - {fileID: 380346462}
